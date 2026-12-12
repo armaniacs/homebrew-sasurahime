@@ -1,8 +1,8 @@
 class Sasurahime < Formula
   desc "macOS developer cache cleaner"
   homepage "https://github.com/armaniacs/sasurahime"
-  url "https://github.com/armaniacs/sasurahime/archive/refs/tags/v0.5.4.tar.gz"
-  sha256 "6f3ad11fe97b4f73950fd2ff5b2e51a68ee1f98ab32fc1de811370b429786162"
+  url "https://github.com/armaniacs/sasurahime/archive/refs/tags/v0.5.5.tar.gz"
+  sha256 "d5aa66f0b90c03e2de80ffca908c188ab5f2837370e98a5ab240d372a98878e7"
   license "Apache-2.0"
 
   depends_on "rust" => :build
